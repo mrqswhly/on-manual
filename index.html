@@ -889,11 +889,11 @@ ERAS.forEach((e,i)=>{
 });
 const crumbs=['why does this remind me of 2014','mercury rx dates','casting sheet v7','flight MAD → CMN','is tea a personality','f/1.4 vs f/2','who said that','solar return','song idea (do not lose)','lighting reference','agency submissions','what did she mean','scene 12 notes','tab I forgot about','self-tape, Thursday','Stetts — avails','Codex locations','Dawnn: Florida, 1991','grade the Paris roll','call my aunt'];
 for(let i=0;i<64;i++){const d=document.createElement('div');d.className='thought';d.textContent=crumbs[i%crumbs.length];add(d,(rnd()-.5)*3400,(rnd()-.5)*2100,-rnd()*GAP*8.2,-1)}
-const hello=document.createElement('div');hello.className='card';hello.style.width='1100px';
-hello.innerHTML='<span class="num mono">You are inside</span><h2 style="font-size:150px"><em class="hand">116 tabs open.</em></h2><p>None of them by accident.</p>';
+const hello=document.createElement('div');hello.className='card';hello.style.width=mobile?'640px':'1100px';
+hello.innerHTML='<span class="num mono">You are inside</span><h2 style="font-size:min(150px,22vw)"><em class="hand">116 tabs open.</em></h2><p>None of them by accident.</p>';
 add(hello,0,0,-FOCUS+O,-2);
-const fin=document.createElement('div');fin.className='card';fin.style.width='1100px';
-fin.innerHTML=`<span class="num mono">Last tab open</span><h2 style="font-size:150px">Simply, <em class="hand">Marquis.</em></h2><p>Everything on manual. Nothing complicated. I think about all of it so you don’t have to.</p><span class="open mono">Make something with me ↗</span>`;
+const fin=document.createElement('div');fin.className='card';fin.style.width=mobile?'640px':'1100px';
+fin.innerHTML=`<span class="num mono">Last tab open</span><h2 style="font-size:min(150px,15vw)">Simply, <em class="hand">Marquis.</em></h2><p>Everything on manual. Nothing complicated. I think about all of it so you don’t have to.</p><span class="open mono">Make something with me ↗</span>`;
 fin.onclick=()=>{window.open('mailto:marquis@sanssecret.agency','_top')};
 add(fin,0,0,-(ERAS.length+1)*GAP,99);
 
